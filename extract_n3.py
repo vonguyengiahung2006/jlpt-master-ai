@@ -9,7 +9,7 @@ from google import genai
 from google.genai import types
 
 # ================= CẤU HÌNH CHUNG =================
-API_KEY = "AQ.Ab8RN6IDpsHvDUVbVNG387cpr2zWphCQ4gncCUhAg8wsDCN_Eg"          # Dán API Key của bạn vào đây
+API_KEY = "GEMINI_API_KEY"          # Dán API Key của bạn vào đây
 ROOT_FOLDER = "JLPT_N3"          # Thư mục mẹ chứa tất cả các thư mục N5..N1
 OUTPUT_FILE = "jlpt_master_database.json"
 CHECKPOINT_FILE = "processed_folders.json"
